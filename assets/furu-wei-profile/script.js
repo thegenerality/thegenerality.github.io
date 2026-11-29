@@ -21,7 +21,7 @@
     heroMission: "推进人工智能研究前沿，构建下一代人工智能模型、系统与体验。",
     heroProfile: "个人简介",
     heroResearch: "探索研究",
-    heroDisciplines: "基础模型 / 通用人工智能",
+    heroDisciplines: "推进智能前沿",
     heroOrganization: "微软亚洲研究院",
     portraitAlt: "韦福如，微软研究院官方肖像",
     profileLabel: "个人简介",
