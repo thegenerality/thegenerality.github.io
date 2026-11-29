@@ -63,7 +63,7 @@
     honor2021: "杰出论文奖提名",
     honor2021Detail: "AAAI 国际人工智能会议",
     honor2020: "北京市劳动模范",
-    honor2019: "世界互联网领先科技成果奖",
+    honor2019: "世界互联网大会领先科技成果奖",
     honor2019Detail: "统一自然语言预训练模型与机器阅读理解",
     honor2018: "最佳学生论文奖",
     honor2018Detail: "ACM SIGKDD 国际会议",
