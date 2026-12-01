@@ -694,6 +694,10 @@ h2 {
   text-underline-offset: 5px;
 }
 
+.highlight-title--featured {
+  color: var(--accent);
+}
+
 .research-highlight:hover .highlight-title {
   color: var(--accent);
   text-decoration-line: underline;
