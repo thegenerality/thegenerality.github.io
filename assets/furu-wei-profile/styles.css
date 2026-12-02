@@ -556,6 +556,10 @@ h2 {
   font-weight: 500;
 }
 
+.profile-background {
+  margin-top: 24px;
+}
+
 .leadership-section {
   background: var(--soft);
 }
