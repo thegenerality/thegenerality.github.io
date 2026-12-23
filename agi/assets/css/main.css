@@ -22107,16 +22107,16 @@ pre[class*="language-"].line-numbers>code {
 
 .nav .small-caps {
     font-family: Charter, Georgia, serif;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.4;
     letter-spacing: normal;
     text-transform: none
 }
 
-@media (min-width: 576px) {
+@media (min-width: 480px) {
     .nav .small-caps>li.ml-sm-1\.75 {
-        margin-left: 1.75rem !important
+        margin-left: 1.25rem !important
     }
 }
 
