@@ -22105,6 +22105,21 @@ pre[class*="language-"].line-numbers>code {
     opacity: 0.5
 }
 
+.nav .small-caps {
+    font-family: Charter, Georgia, serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-transform: none
+}
+
+@media (min-width: 576px) {
+    .nav .small-caps>li.ml-sm-1\.75 {
+        margin-left: 1.75rem !important
+    }
+}
+
 .post-card-tags {
     color: rgba(0, 0, 0, 0.5);
     color: rgba(var(--fg), 0.5)

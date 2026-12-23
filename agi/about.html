@@ -6,100 +6,104 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'UA-71156606-1');
     </script>
-    <meta charset="utf-8" />
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>Advancing AI for Humanity</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <link rel="stylesheet" type="text/css" href="./assets/css/main.css" />
-
-    <script type="text/javascript">document.documentElement.className = 'js';</script>
     <meta name="referrer" content="no-referrer-when-downgrade" />
-    
     <meta property="og:image:width" content="3200" />
     <meta property="og:image:height" content="1800" />
-
     <meta name="generator" content="Ghost 5.12" />
-    <style id="gh-members-styles">
-        .gh-post-upgrade-cta-content,
-        .gh-post-upgrade-cta {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-            text-align: center;
-            width: 100%;
-            color: #ffffff;
-            font-size: 16px;
-        }
-
-        .gh-post-upgrade-cta-content {
-            border-radius: 8px;
-            padding: 40px 4vw;
-        }
-
-        .gh-post-upgrade-cta h2 {
-            color: #ffffff;
-            font-size: 28px;
-            letter-spacing: -0.2px;
-            margin: 0;
-            padding: 0;
-        }
-
-        .gh-post-upgrade-cta p {
-            margin: 20px 0 0;
-            padding: 0;
-        }
-
-        .gh-post-upgrade-cta small {
-            font-size: 16px;
-            letter-spacing: -0.2px;
-        }
-
-        .gh-post-upgrade-cta a {
-            color: #ffffff;
-            cursor: pointer;
-            font-weight: 500;
-            box-shadow: none;
-            text-decoration: underline;
-        }
-
-        .gh-post-upgrade-cta a:hover {
-            color: #ffffff;
-            opacity: 0.8;
-            box-shadow: none;
-            text-decoration: underline;
-        }
-
-        .gh-post-upgrade-cta a.gh-btn {
-            display: block;
-            background: #ffffff;
-            text-decoration: none;
-            margin: 28px 0 0;
-            padding: 8px 18px;
-            border-radius: 4px;
-            font-size: 16px;
-            font-weight: 600;
-        }
-
-        .gh-post-upgrade-cta a.gh-btn:hover {
-            opacity: 0.92;
-        }
-    </style>
+    <link rel="stylesheet" type="text/css" href="./assets/css/main.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/cards.min.css" />
+    <script type="text/javascript">document.documentElement.className = 'js';</script>
     <script defer src="./assets/js/cards.min.js"></script>
     <style>
         :root {
             --ghost-accent-color: #15171A;
         }
+
+        .research-highlights {
+            margin-top: 44px;
+            padding-top: 44px;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        .about-section-heading {
+            display: flex;
+            align-items: baseline;
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        .about-section-heading h2 {
+            margin: 0;
+            font-size: 25px;
+            font-weight: 400;
+            line-height: 1.35;
+            letter-spacing: -0.6px;
+        }
+
+        .research-highlights-list {
+            margin: 0;
+            padding: 0 0 0 22px;
+        }
+
+        .research-highlights-list li {
+            padding-left: 6px;
+        }
+
+        .research-highlights-list li.year-start:not(:first-child) {
+            margin-top: 24px;
+        }
+
+        .highlight-entry {
+            display: grid;
+            grid-template-columns: 92px minmax(0, 1fr);
+            align-items: baseline;
+            gap: 16px;
+            padding: 9px 0;
+        }
+
+        .highlight-entry time {
+            font-size: 13px;
+            line-height: 1.65;
+            letter-spacing: 0.1px;
+            opacity: 0.55;
+        }
+
+        .highlight-entry a {
+            display: block;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        @media (max-width: 575px) {
+            .research-highlights {
+                margin-top: 36px;
+                padding-top: 36px;
+            }
+
+            .about-section-heading {
+                align-items: flex-start;
+                margin-bottom: 20px;
+            }
+
+            .about-section-heading h2 {
+                font-size: 22px;
+            }
+
+            .highlight-entry {
+                grid-template-columns: 74px minmax(0, 1fr);
+                gap: 12px;
+            }
+        }
     </style>
-    <link rel="stylesheet" type="text/css" href="./assets/css/cards.min.css">
 </head>
 
 <body>
-
     <header>
         <nav class="nav container" data-url="/blog/">
             <div class="nav-row row align-items-center">
@@ -108,231 +112,72 @@
                 </div>
                 <div class="col col-sm-auto">
                     <ul class="d-flex flex-row align-items-center justify-content-between small-caps">
-                        <div class="d-sm-none nav-symbol-wrap">
-                        </div>
-                        
-                        <!--li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="overview.html"
-                                data-slug="research">Overview</a></li-->
-
-                        <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="research.html"
-                            data-slug="research">Research</a></li>
-
-                    <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="blog.html"
-                            data-slug="blog">Blog</a></li>
-
-                    <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link active" href="about.html"
-                            data-slug="about">About</a></li>
+                        <div class="d-sm-none nav-symbol-wrap"></div>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px">
+                            <a class="nav-link" href="index.html" data-slug="research">Research</a>
+                        </li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px">
+                            <a class="nav-link" href="models.html" data-slug="models">Models</a>
+                        </li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px">
+                            <a class="nav-link" href="blog.html" data-slug="blog">Blog</a>
+                        </li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px">
+                            <a class="nav-link active" href="about.html" data-slug="about">About</a>
+                        </li>
                     </ul>
                 </div>
             </div>
         </nav>
-
     </header>
+
     <div class="container mt-4" style="text-align:justify">
         <p>
-        Our long-term mission is to advance <i>AI</i> <i>for humanity</i>. We advance the frontier of AI research and build next-generation AI models, systems, and experiences. <font style="padding-left:0px; padding-top:10px; font-size:13pt"></font>
+            We advance the frontier of AI research and build next-generation AI models, systems, and experiences.
         </p>
+        <section class="research-highlights" aria-labelledby="research-highlights-title">
+            <div class="about-section-heading">
+                <h2 id="research-highlights-title">Research highlights</h2>
+            </div>
+            <ul class="research-highlights-list">
+                <li class="year-start"><div class="highlight-entry"><time datetime="2026-09">Sep 2026</time><a href="https://arxiv.org/abs/2609.26781" target="_blank" rel="noopener noreferrer">Agensh</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-09">Sep 2026</time><a href="https://arxiv.org/abs/2609.15851" target="_blank" rel="noopener noreferrer">Learning to Coach</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-07">Jul 2026</time><a href="https://arxiv.org/abs/2607.18110" target="_blank" rel="noopener noreferrer">LLM-as-a-Coach (Experiential Learning)</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-07">Jul 2026</time><a href="https://arxiv.org/abs/2607.04763" target="_blank" rel="noopener noreferrer">ReOPD</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-06">Jun 2026</time><a href="https://arxiv.org/abs/2606.06467" target="_blank" rel="noopener noreferrer">YOCO-S (Sparse YOCO)</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-04">Apr 2026</time><a href="https://arxiv.org/abs/2604.01220" target="_blank" rel="noopener noreferrer">YOCO-U (Looped YOCO)</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-02">Feb 2026</time><a href="https://arxiv.org/abs/2602.12275" target="_blank" rel="noopener noreferrer">On-Policy Context Distillation</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2026-01">Jan 2026</time><a href="https://arxiv.org/abs/2601.18184" target="_blank" rel="noopener noreferrer">VibeVoice-ASR</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2025-10">Oct 2025</time><a href="https://arxiv.org/abs/2510.13998" target="_blank" rel="noopener noreferrer">BitDistill</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2025-08">Aug 2025</time><a href="https://github.com/microsoft/VibeVoice" target="_blank" rel="noopener noreferrer">VibeVoice</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2025-06">Jun 2025</time><a href="https://arxiv.org/abs/2506.08007" target="_blank" rel="noopener noreferrer">RPT</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2024-12">Dec 2024</time><a href="https://arxiv.org/abs/2412.08635" target="_blank" rel="noopener noreferrer">LatentLM</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2024-10">Oct 2024</time><a href="https://arxiv.org/abs/2410.05258" target="_blank" rel="noopener noreferrer">Differential Transformer</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2024-05">May 2024</time><a href="https://arxiv.org/abs/2405.05254" target="_blank" rel="noopener noreferrer">YOCO</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2024-02">Feb 2024</time><a href="https://arxiv.org/abs/2402.17764" target="_blank" rel="noopener noreferrer">BitNet b1.58: The Era of 1-bit LLMs</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2024-02">Feb 2024</time><a href="https://arxiv.org/abs/2402.05672" target="_blank" rel="noopener noreferrer">(m)E5</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2023-10">Oct 2023</time><a href="https://arxiv.org/abs/2310.11453" target="_blank" rel="noopener noreferrer">BitNet</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-07">Jul 2023</time><a href="https://arxiv.org/abs/2307.08621" target="_blank" rel="noopener noreferrer">RetNet</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-07">Jul 2023</time><a href="https://arxiv.org/abs/2307.02486" target="_blank" rel="noopener noreferrer">LongNet</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-06">Jun 2023</time><a href="https://arxiv.org/abs/2306.14824" target="_blank" rel="noopener noreferrer">Kosmos-2</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-06">Jun 2023</time><a href="https://arxiv.org/abs/2306.08543" target="_blank" rel="noopener noreferrer">MiniLLM (On-Policy Distillation)</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-02">Feb 2023</time><a href="https://arxiv.org/abs/2302.14045" target="_blank" rel="noopener noreferrer">Kosmos-1</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2023-01">Jan 2023</time><a href="https://arxiv.org/abs/2301.02111" target="_blank" rel="noopener noreferrer">VALL-E</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2022-08">Aug 2022</time><a href="https://arxiv.org/abs/2208.10442" target="_blank" rel="noopener noreferrer">BEiT-3</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2022-04">Apr 2022</time><a href="https://arxiv.org/abs/2204.08387" target="_blank" rel="noopener noreferrer">LayoutLM v3</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2022-03">Mar 2022</time><a href="https://arxiv.org/abs/2203.00555" target="_blank" rel="noopener noreferrer">DeepNet</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2021-10">Oct 2021</time><a href="https://arxiv.org/abs/2110.13900" target="_blank" rel="noopener noreferrer">WavLM</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2021-06">Jun 2021</time><a href="https://arxiv.org/abs/2106.16138" target="_blank" rel="noopener noreferrer">XLM-E</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2021-06">Jun 2021</time><a href="https://arxiv.org/abs/2106.08254" target="_blank" rel="noopener noreferrer">BEiT</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2020-02">Feb 2020</time><a href="https://arxiv.org/abs/2002.10957" target="_blank" rel="noopener noreferrer">MiniLM</a></div></li>
+                <li class="year-start"><div class="highlight-entry"><time datetime="2019-12">Dec 2019</time><a href="https://arxiv.org/abs/1912.13318" target="_blank" rel="noopener noreferrer">LayoutLM</a></div></li>
+                <li><div class="highlight-entry"><time datetime="2019-05">May 2019</time><a href="https://arxiv.org/abs/1905.03197" target="_blank" rel="noopener noreferrer">UniLM</a></div></li>
+            </ul>
+        </section>
         <br>
-        
-        <!--p>
-        <b><i>Agentic Transformation</i></b> [07/2025 - ]
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li>10/25: <a href="https://arxiv.org/abs/2510.11391">DocReward</a></li>
-        <li>more coming</li>
-        </ul>
-        </p>
-        <br-->
-        
-        <p>
-        <b><i>Building Next-Generation AI Models and Systems</i></b>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li>10/26: <a href="https://github.com/microsoft/Agensh">Agensh (Multiagent-native Harness)</a></li>
-        <li>09/26: <a href="https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B">VibeVoice-ASR-Streaming</a></li>
-        <li>07/26: <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet">VibeVoice-ASR-BitNet</a></li>
-        <li>07/26: <a href="https://huggingface.co/microsoft/bitnet-embedding-270m">BitNet Embedding Model</a></li>
-        <li>01/26: <a href="https://huggingface.co/microsoft/VibeVoice-ASR">VibeVoice-ASR</a></li>
-        <li>12/25: <a href="https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B">VibeVoice-Realtime-0.5B</a></li>
-        <li>08/25: <a href="https://huggingface.co/collections/microsoft/vibevoice-68a2ef24a875c44be47b034f">VibeVoice</a></li>
-        <li>04/25: <a href="https://huggingface.co/microsoft/bitnet-b1.58-2B-4T">BitNet b1.58 2B4T</a></li>
-        <li>more coming</li>
-        </ul>
-        </p>
-        <br>
-                
-        <!--p>
-        <b><i>A New Paradigm of AI</i></b>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li>coming soon</li>
-                
-        </ul>
-        </p>
-        <br-->
-        
-        <b><i>Frontier AI Research</i></b>
-        <br>
-        <p style="padding-top:10px">
-        We published and open-sourced our research and models on Foundation Models and General AI.
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>Model Architecture</b>: BitNet (v1 | b1.58 | a4.8 | v2) / 1-bit LLMs, YOCO / Decoder-Decoder Architecture (YOCO | YOCO-U | YOCO-S), DIFF / Differential Transformer, ReSa / Rectified Sparse Attention, MH-MoE / 1-bit MoE, RetNet, LongNet, DeepNet</li>
-        <li><b>Learning Paradigm</b>: TPT / Thinking Augmented Pre-Training, RPT / Reinforcement Pre-Training, RRM / Reward Reasoning Model, Adaptive Thinking Model</li>
-        <li><b>Online/Continual Learning</b>: On-Policy Context Distillation, Online Experiential Learning, LLM-as-a-Coach / Experiential Learning, Learning to Coach</li>
-        <li><b>RL in LLMs</b>: GMPO, OPO</li>
-        <li><b>Multimodality</b>: VibeVoice, LatentLM / Latent Language Modeling, (M)VoT, Kosmos-*, VALL-E*</li>
-        <li><b>Multiagent</b>: LLM-in-Sandbox, Agentic Organization / Asynchronous Thinking</li>
-        <li><b>Distillation</b>: ReOPD (Replayed-Prefix On-Policy Distillation), GAD (Black-Box On-Policy Distillation), MiniLLM (On-Policy Distillation) </li>
-        <li><b>Synthetic Data</b>: QUEST, SynthLLM, GLAN </li>
-        <li><b>System & Hardware</b>: BitNet.cpp / 1-bit AI Infra</li>
-        <li><b>Agent Harness</b>: Agensh (Agens Harness)</li>
-        <br>
-        <li><b>OSS Models on GitHub/HuggingFace</b>: VibeVoice-ASR-Streaming, VibeVoice-ASR-BitNet, BitEmbed (BitNet Embedding Model), Harrier (Embedding Model), VibeVoice-ASR, VibeVoice-Realtime-0.5B, VibeVoice, BitNet b1.58 2B4T, (m)E5, Kosmos-2, WavLM, BEiT-3, BEiT, LayoutLM(-1/2/3), InfoXLM, MiniLM</li>
-        </ul>
-        
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>Large-Scale Pre-trained Models</b>: BEiT-3, BEiT, WavLM, LayoutLM*, XLM-E, InfoXLM, MiniLM*, UniLM</li>
-        </ul>
-        
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>OSS Projects</b></li>
-        <li style="padding-left:10px"><a href="https://github.com/microsoft/Agensh" target="_blank"><font color="blue">microsoft/Agensh</font>: A Decentralized, Scalable, Multiagent-native Harness</a> </li>
-        <li style="padding-left:10px"><a href="https://github.com/microsoft/VibeVoice" target="_blank"><font color="blue">microsoft/VibeVoice</font>: Open-Source Frontier Voice AI</a> </li>
-        <li style="padding-left:10px"><a href="https://github.com/microsoft/BitNet" target="_blank"><font color="blue">microsoft/BitNet</font>: 1-bit AI Infra: Official inference framework for 1-bit LLMs</a> </li>
-        <li style="padding-left:10px"><a href="https://github.com/microsoft/unilm" target="_blank"><font color="blue">microsoft/unilm</font>: Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities</a> </li>
-        </ul>
-        </p>
-        <br>
-                
-        <!--p>
-        <b><i>The Next Recipe</i></b> [06/2024 - ]
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>R1.1</b> (Efficiency Revolution of AI): <b>BitNet</b> (b1.58 | a4.8) + MH-MoE + YOCO</li>
-        <li><b>R1.2</b> (Transformer in the Post-Transformer Era: Generally better with less hallucination & better long-sequence reasoning): <b>DIFF Transformer</b></li>
-        <li><b>R2.1</b> (A New Paradigm of Multimodality): <b>LatentLM</b></li>
-        <li><b>R2.2</b>: coming soon</li>
-        <li><b>R3</b> (New Generation of (M)LLMs and Generative AI):  R1.1 + R1.2 + R2.1 + R2.2</li>
-         
-        </ul>
-        </p>
-        <br>
-        
-        <p>
-        ==
-        <br>
-        </b>
-        
-        <p>
-        <b><i>The Second Curve of Scaling Law</i></b>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>Scaling Law</b>:<font color="red"> <a href="./assets/doc/The Second Curve of Scaling Law_Furu Wei_public.pdf">The Second Curve of Scaling Law</a></font></li>
-        <b>Model Architecture - (The Revolution of Model) Efficiency</b>
-        <li>&nbsp;&nbsp;&nbsp;&nbsp;<b>The Era of 1-bit LLMs</b>:<font color="red"> <a href="https://arxiv.org/abs/2402.17764">(BitNet b1.58) All Large Language Models are in 1.58 Bits</a> <font color="black">|</font> <a href="https://github.com/microsoft/unilm/blob/master/bitnet/The-Era-of-1-bit-LLMs__Training_Tips_Code_FAQ.pdf">Training Tips, Code and FAQ</a></font></li>
-        <li>&nbsp;&nbsp;&nbsp;&nbsp;<b>Fully & Extremely Sparsely-Activated LLMs</b>:<font color="red"> <a href="https://arxiv.org/abs/2407.10969">(Block) Q-Sparse: All Large Language Models can be Fully Sparsely-Activated</a></font></li>
-        <li>&nbsp;&nbsp;&nbsp;&nbsp;<b>You Only Cache Once</b>:<font color="red"> <a href="https://arxiv.org/abs/2405.05254">You Only Cache Once: Decoder-Decoder Architectures for Language Models</a> <font color="black">|</font> <a href="https://arxiv.org/abs/2405.05254">Gated RetNet / RetNet-3</a></font></li>
-        <b>Model Architecture - Capability</b>
-        <li>&nbsp;&nbsp;&nbsp;&nbsp;<b>DIFF</b>:<font color="red"> <a href="https://arxiv.org/abs/2410.05258">Differential Transformer</a></font></li>
-        <li><b>The Learning Law</b>:<font color="red"> <a href="https://arxiv.org/abs/2402.17759">Towards Optimal Learning of Language Models</a></font></li>
-        </ul>
-        </p>
-        <br>
-        
-        <p>
-        ==
-        <br>
-        </b>
-        
-        <p>
-        <i>Foundation Models</i>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>The Evolution of (M)LLMs</b>:<br><font color="red">Kosmos-1/2/2.5/G</font>, <font color="red">VALL-E</font></li>
-        <br>
-        <li>#<b>TheBigConvergence</b> of foundation models and large-scale self-supervised pre-training across tasks, languages, and modalities.</li>
-        <li>Language: <font color="blue">UniLM</font>(-2)</li>
-        <li>Multilingual: InfoXLM, <font color="blue">XLM-E</font></li>
-        <li>Vision: <font color="blue">BEiT</font>(-2)</li>
-        <li>Speech: WavLM, SpeechLM, <font color="blue">VALL-E</font></li>
-        <li>Multimodal: VLMo, <font color="blue">BEiT-3</font></li>
-        <li>Document (Multimodal): <font color="blue">Layout(X)LM(-2/3)</font></li>
-        <li>General-purpose: <font color="blue">MetaLM</font></li>
-        
-        </ul>
-        </p>
-        <br>
-        
-        <p>
-        <i>Foundation Architecture</i>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>The Revolution of Model Architecture</b>:<br><font color="red">RetNet</font>, <font color="red">BitNet</font>, <font color="red">LongNet</font><br><font color="red">TorchScale</font> (<b>Library</b>)</li>
-        <br>
-        <li>Fundamental research on modeling generality and capability, as well as training stability and efficiency.</li>
-        <li><font color="blue">DeepNet</font>: training stability</li>
-        <li><font color="blue">Magneto</font>: modeling generality</li>
-        <li><font color="blue">Multiway Transformers</font>: multimodal modeling</li>
-        <li>X-MoE: efficiency</li>
-        <li><font color="blue">LEX Transformer</font>: better position embedding and length extrapolation</li>
-        </ul>
-        </p>
-        <br>
-        
-        <p>
-        <i>Science of Intelligence</i>
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li>Understanding the principles and theoretical boundary of (artificial general) intelligence</li>
-        <li><a href="https://arxiv.org/abs/2212.10559" target=_blank><font color="blue">Why Can GPT Learn In-Context?</font></a></li>
-        </ul>
-        
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li><b>The Learning Law</b></li>
-        <li><font color="red"> <a href="https://arxiv.org/abs/2402.17759">Towards Optimal Learning of Language Models</a></font></li>
-        </ul>
-        </p>
-        <br>
-        
-        <p>
-        <i>LLMOps</i>: Research and technology for building AI products w/ foundation models. 
-        <br>
-        <ul style="padding-left:30px; padding-top:10px; font-size:13pt">
-        <li>General technology for <b>enabling AI capabilities w/ (M)LLMs</b></li>
-        <li><font color="red">MiniLLM</font>: LLM Distillation</li>
-        <li><font color="blue">AdaLLM: LLM Adaptation</font></li>
-        <li><font color="blue">LLM Accelerator</font></li>
-        <li>Promptist, Extensible Prompts, Structured Prompting</li>
-        <br>
-        <li>Effective and efficient approaches to deploying large AI models in practice</li>
-        <li><font color="blue">MiniLM</font>(-2), <font color="blue">xTune</font>, EdgeFormer, <font color="blue">Aggressive Decoding</font></li>
-        </ul>
-        </p>
-        <br>
-        <p>
-        In addition to the research achievements, these models are significant parts of Microsoft's own family of large AI (foundation) models powering language and multimodal tasks and scenarios across products in Microsoft. Moreover, our research tops public benchmarks and leaderboards across language, vision, speech, and multimodal tasks, and hugely contributes to the open source community through GitHub and Hugging Face.</p>
-       
-       <br>
-       <p>More information about our <a href="research.html"><font color="blue">Research</font></a><!-- and <a href="overview.html"><font color="blue">Highlights</font></a>--><!--.</p-->
-        
-        <!--br>
-          <p> <a href="https://github.com/microsoft/unilm" target="_blank"><font color="blue">microsoft/unilm</font>: Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities</a> </p>
-          <p> <a href="https://github.com/microsoft/BitNet" target="_blank"><font color="blue">microsoft/BitNet</font>: 1-bit AI Infra: Official inference framework for 1-bit LLMs</a> </p>
-        <!--p> <a href="https://github.com/microsoft/torchscale" target="_blank"><font color="blue">microsoft/torchscale</font>: Neural Architecture for General AI</a> </p>
-        <p> <a href="https://github.com/microsoft/LMOps" target="_blank"><font color="blue">microsoft/lmops</font>: General technology for enabling AI capabilities w/ (M)LLMs</a> </p-->
-        
-        <p>
-            We are hiring at all levels (including FTE researchers and interns)! If you are interested in working with us on Foundation Models and General AI, NLP, Speech, and Multimodal AI, 
-            please send your resume to <a href = "mailto: fuwei@microsoft.com"><u>fuwei@microsoft.com</u></a>.
-        </p>
-        <br>
-        
     </div>
 
-
-
     <footer class="footer container medium-xsmall-copy line-height-1.6">
-
         <div class="row align-items-center mb-0.125">
             <div class="col-12 col-md mb-0.5">
                 <a class="fade" style="margin-top:1px" href="/">&copy; 2022</a>
@@ -341,8 +186,5 @@
     </footer>
 
     <script type="text/javascript" src="./assets/js/main.min.js"></script>
-
-
 </body>
-
 </html>

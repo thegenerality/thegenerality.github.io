@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-71156606-1');
+    </script>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Models | Advancing AI for Humanity</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/main.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/cards.min.css" />
+    <script type="text/javascript">document.documentElement.className = 'js';</script>
+    <script defer src="./assets/js/cards.min.js"></script>
+    <style>
+        .models-section + .models-section {
+            margin-top: 44px;
+            padding-top: 44px;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        .models-section h1,
+        .models-section h2 {
+            margin: 0 0 26px;
+            font-size: 25px;
+            font-weight: 400;
+            line-height: 1.35;
+            letter-spacing: -0.6px;
+        }
+
+        .open-models-list,
+        .models-list {
+            margin: 0;
+            padding-left: 22px;
+        }
+
+        .open-models-list li {
+            padding: 7px 0 7px 6px;
+        }
+
+        .models-list li {
+            padding-left: 6px;
+        }
+
+        .models-list li.year-start:not(:first-child) {
+            margin-top: 24px;
+        }
+
+        .model-entry {
+            display: grid;
+            grid-template-columns: 92px minmax(0, 1fr);
+            align-items: baseline;
+            gap: 16px;
+            padding: 11px 0;
+        }
+
+        .model-entry time {
+            font-size: 13px;
+            line-height: 1.65;
+            letter-spacing: 0.1px;
+            opacity: 0.55;
+        }
+
+        .model-content,
+        .model-resources {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+        }
+
+        .model-content {
+            gap: 8px 18px;
+        }
+
+        .model-name {
+            font-size: 17px;
+            line-height: 1.55;
+        }
+
+        .model-resources {
+            gap: 0;
+            font-size: 14px;
+            line-height: 1.65;
+            opacity: 0.78;
+        }
+
+        .resource-separator {
+            padding: 0 7px;
+            opacity: 0.55;
+        }
+
+        @media (max-width: 575px) {
+            .models-section + .models-section {
+                margin-top: 36px;
+                padding-top: 36px;
+            }
+
+            .models-section h1,
+            .models-section h2 {
+                font-size: 22px;
+                margin-bottom: 20px;
+            }
+
+            .model-entry {
+                grid-template-columns: 74px minmax(0, 1fr);
+                gap: 12px;
+            }
+
+            .model-content {
+                display: block;
+            }
+
+            .model-name,
+            .model-resources {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="nav container" data-url="/blog/">
+            <div class="nav-row row align-items-center">
+                <div class="d-none d-sm-block col-sm nav-symbol-wrap">
+                    <a href="./index.html"> Home </a>
+                </div>
+                <div class="col col-sm-auto">
+                    <ul class="d-flex flex-row align-items-center justify-content-between small-caps">
+                        <div class="d-sm-none nav-symbol-wrap"></div>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="index.html" data-slug="research">Research</a></li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link active" href="models.html" data-slug="models">Models</a></li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="blog.html" data-slug="blog">Blog</a></li>
+                        <li class="ml-sm-1.75" style="margin-top:0.5px"><a class="nav-link" href="about.html" data-slug="about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <section class="models-section" aria-labelledby="open-models-title">
+            <h1 id="open-models-title">Open models for everyone</h1>
+            <ul class="open-models-list">
+            <li><a href="https://github.com/microsoft/Agensh" target="_blank" rel="noopener noreferrer"><b>microsoft/Agensh</b>: A Decentralized, Scalable Multiagent Harness</a></li>
+            <li><a href="https://github.com/microsoft/VibeVoice" target="_blank" rel="noopener noreferrer"><b>microsoft/VibeVoice</b>: Open-Source Frontier Voice AI</a></li>
+            <li><a href="https://github.com/microsoft/BitNet" target="_blank" rel="noopener noreferrer"><b>microsoft/BitNet</b>: 1-bit AI Infra: Official inference framework for 1-bit LLMs</a></li>
+            <li><a href="https://github.com/microsoft/unilm" target="_blank" rel="noopener noreferrer"><b>microsoft/unilm</b>: Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities</a></li>
+            </ul>
+        </section>
+
+        <section class="models-section" aria-labelledby="models-projects-title">
+            <h2 id="models-projects-title">Models and projects</h2>
+            <ul class="models-list">
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2026-09">Sep 2026</time>
+                    <div class="model-content">
+                        <span class="model-name">VibeVoice ASR Streaming</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B" target="_blank" rel="noopener noreferrer">VibeVoice-ASR-Streaming-7B</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-1.5B" target="_blank" rel="noopener noreferrer">VibeVoice-ASR-Streaming-1.5B</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2026-07">Jul 2026</time>
+                    <div class="model-content">
+                        <span class="model-name">VibeVoice ASR BitNet / VibeASR.cpp</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/VibeASR.cpp/tree/main" target="_blank" rel="noopener noreferrer">microsoft/VibeASR.cpp/tree/main</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet" target="_blank" rel="noopener noreferrer">VibeVoice-ASR-BitNet</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2026-07">Jul 2026</time>
+                    <div class="model-content">
+                        <span class="model-name">BitEmbed</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/BitNet-embedding-270M" target="_blank" rel="noopener noreferrer">BitNet-embedding-270M</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/BitNet-embedding-0.6B" target="_blank" rel="noopener noreferrer">BitNet-embedding-0.6B</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2026-03">Mar 2026</time>
+                    <div class="model-content">
+                        <span class="model-name">Harrier (Embeddings Model)</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/harrier-oss-v1-270m" target="_blank" rel="noopener noreferrer">harrier-oss-v1-270m</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/harrier-oss-v1-0.6b" target="_blank" rel="noopener noreferrer">harrier-oss-v1-0.6b</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/harrier-oss-v1-27b" target="_blank" rel="noopener noreferrer">harrier-oss-v1-27b</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2026-01">Jan 2026</time>
+                    <div class="model-content">
+                        <span class="model-name">VibeVoice ASR</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/VibeVoice/tree/main/finetuning-asr" target="_blank" rel="noopener noreferrer">microsoft/VibeVoice/finetuning-asr</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/VibeVoice-ASR" target="_blank" rel="noopener noreferrer">VibeVoice-ASR</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/VibeVoice-ASR-HF" target="_blank" rel="noopener noreferrer">VibeVoice-ASR-HF</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2025-12">Dec 2025</time>
+                    <div class="model-content">
+                        <span class="model-name">VibeVoice Realtime</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B" target="_blank" rel="noopener noreferrer">VibeVoice-Realtime-0.5B</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2025-08">Aug 2025</time>
+                    <div class="model-content">
+                        <span class="model-name">VibeVoice</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/VibeVoice-1.5B" target="_blank" rel="noopener noreferrer">VibeVoice-1.5B</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2025-04">Apr 2025</time>
+                    <div class="model-content">
+                        <span class="model-name">BitNet b1.58 2B4T</span>
+                        <span class="model-resources"><a href="https://huggingface.co/microsoft/bitnet-b1.58-2B-4T" target="_blank" rel="noopener noreferrer">bitnet-b1.58-2B-4T</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/bitnet-b1.58-2b-4t-bf16" target="_blank" rel="noopener noreferrer">bitnet-b1.58-2b-4t-bf16</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/bitnet-b1.58-2b-4t-gguf" target="_blank" rel="noopener noreferrer">bitnet-b1.58-2b-4t-gguf</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2024-10">Oct 2024</time>
+                    <div class="model-content">
+                        <span class="model-name">bitnet.cpp</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/BitNet/tree/main" target="_blank" rel="noopener noreferrer">BitNet/tree/main</a><span class="resource-separator"> · </span><a href="https://github.com/microsoft/BitNet/tree/main/gpu" target="_blank" rel="noopener noreferrer">BitNet/gpu</a><span class="resource-separator"> · </span><a href="https://github.com/microsoft/BitNet/tree/main/src" target="_blank" rel="noopener noreferrer">BitNet/src</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2024-02">Feb 2024</time>
+                    <div class="model-content">
+                        <span class="model-name">Multilingual E5</span>
+                        <span class="model-resources"><a href="https://huggingface.co/intfloat/multilingual-e5-base" target="_blank" rel="noopener noreferrer">multilingual-e5-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/multilingual-e5-large" target="_blank" rel="noopener noreferrer">multilingual-e5-large</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/multilingual-e5-large-instruct" target="_blank" rel="noopener noreferrer">multilingual-e5-large-instruct</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/multilingual-e5-small" target="_blank" rel="noopener noreferrer">multilingual-e5-small</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2023-12">Dec 2023</time>
+                    <div class="model-content">
+                        <span class="model-name">E5-Mistral</span>
+                        <span class="model-resources"><a href="https://huggingface.co/intfloat/e5-mistral-7b-instruct" target="_blank" rel="noopener noreferrer">e5-mistral-7b-instruct</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2023-09">Sep 2023</time>
+                    <div class="model-content">
+                        <span class="model-name">Kosmos-2.5</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/kosmos-2.5" target="_blank" rel="noopener noreferrer">microsoft/unilm/kosmos-2.5</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/kosmos-2.5" target="_blank" rel="noopener noreferrer">kosmos-2.5</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/kosmos-2.5-chat" target="_blank" rel="noopener noreferrer">kosmos-2.5-chat</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2023-06">Jun 2023</time>
+                    <div class="model-content">
+                        <span class="model-name">Kosmos-2</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/kosmos-2" target="_blank" rel="noopener noreferrer">microsoft/unilm/kosmos-2</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/kosmos-2-patch14-224" target="_blank" rel="noopener noreferrer">kosmos-2-patch14-224</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2022-12">Dec 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">E5</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/e5" target="_blank" rel="noopener noreferrer">microsoft/unilm/e5</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-base" target="_blank" rel="noopener noreferrer">e5-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-base-unsupervised" target="_blank" rel="noopener noreferrer">e5-base-unsupervised</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-base-v2" target="_blank" rel="noopener noreferrer">e5-base-v2</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-large" target="_blank" rel="noopener noreferrer">e5-large</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-large-unsupervised" target="_blank" rel="noopener noreferrer">e5-large-unsupervised</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-large-v2" target="_blank" rel="noopener noreferrer">e5-large-v2</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-small" target="_blank" rel="noopener noreferrer">e5-small</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-small-unsupervised" target="_blank" rel="noopener noreferrer">e5-small-unsupervised</a><span class="resource-separator"> · </span><a href="https://huggingface.co/intfloat/e5-small-v2" target="_blank" rel="noopener noreferrer">e5-small-v2</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2022-12">Dec 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">BEATs</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/beats" target="_blank" rel="noopener noreferrer">microsoft/unilm/beats</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2022-08">Aug 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">BEiT-3</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/beit3" target="_blank" rel="noopener noreferrer">microsoft/unilm/beit3</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2022-08">Aug 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">BEiT v2</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/beit2" target="_blank" rel="noopener noreferrer">microsoft/unilm/beit2</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2022-04">Apr 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">LayoutLMv3</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/layoutlmv3" target="_blank" rel="noopener noreferrer">microsoft/unilm/layoutlmv3</a><span class="resource-separator"> · </span><a href="https://huggingface.co/HYPJUDY/layoutlmv3-base-finetuned-funsd" target="_blank" rel="noopener noreferrer">layoutlmv3-base-finetuned-funsd</a><span class="resource-separator"> · </span><a href="https://huggingface.co/HYPJUDY/layoutlmv3-base-finetuned-publaynet" target="_blank" rel="noopener noreferrer">layoutlmv3-base-finetuned-publaynet</a><span class="resource-separator"> · </span><a href="https://huggingface.co/HYPJUDY/layoutlmv3-large-finetuned-funsd" target="_blank" rel="noopener noreferrer">layoutlmv3-large-finetuned-funsd</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlmv3-base" target="_blank" rel="noopener noreferrer">layoutlmv3-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlmv3-base-chinese" target="_blank" rel="noopener noreferrer">layoutlmv3-base-chinese</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlmv3-large" target="_blank" rel="noopener noreferrer">layoutlmv3-large</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2022-03">Mar 2022</time>
+                    <div class="model-content">
+                        <span class="model-name">DiT — Document Image Transformer</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/dit" target="_blank" rel="noopener noreferrer">microsoft/unilm/dit</a><span class="resource-separator"> · </span><a href="https://huggingface.co/HYPJUDY/dit" target="_blank" rel="noopener noreferrer">dit</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2021-10">Oct 2021</time>
+                    <div class="model-content">
+                        <span class="model-name">WavLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/wavlm" target="_blank" rel="noopener noreferrer">microsoft/unilm/wavlm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/wavlm-base" target="_blank" rel="noopener noreferrer">wavlm-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/wavlm-base-plus" target="_blank" rel="noopener noreferrer">wavlm-base-plus</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/wavlm-large" target="_blank" rel="noopener noreferrer">wavlm-large</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2021-10">Oct 2021</time>
+                    <div class="model-content">
+                        <span class="model-name">MarkupLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/markuplm" target="_blank" rel="noopener noreferrer">microsoft/unilm/markuplm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/markuplm-base" target="_blank" rel="noopener noreferrer">markuplm-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/markuplm-large" target="_blank" rel="noopener noreferrer">markuplm-large</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2021-06">Jun 2021</time>
+                    <div class="model-content">
+                        <span class="model-name">BEiT</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/beit" target="_blank" rel="noopener noreferrer">microsoft/unilm/beit</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/beit-base-patch16-224" target="_blank" rel="noopener noreferrer">beit-base-patch16-224</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/beit-base-patch16-224-pt22k" target="_blank" rel="noopener noreferrer">beit-base-patch16-224-pt22k</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/beit-large-patch16-224" target="_blank" rel="noopener noreferrer">beit-large-patch16-224</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/beit-large-patch16-224-pt22k" target="_blank" rel="noopener noreferrer">beit-large-patch16-224-pt22k</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2020-12">Dec 2020</time>
+                    <div class="model-content">
+                        <span class="model-name">LayoutLMv2 / LayoutXLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/layoutlmv2" target="_blank" rel="noopener noreferrer">unilm/layoutlmv2</a><span class="resource-separator"> · </span><a href="https://github.com/microsoft/unilm/tree/master/layoutxlm" target="_blank" rel="noopener noreferrer">unilm/layoutxlm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlmv2-base-uncased" target="_blank" rel="noopener noreferrer">layoutlmv2-base-uncased</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutxlm-base" target="_blank" rel="noopener noreferrer">layoutxlm-base</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2020-07">Jul 2020</time>
+                    <div class="model-content">
+                        <span class="model-name">InfoXLM / XLM-E</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/infoxlm" target="_blank" rel="noopener noreferrer">microsoft/unilm/infoxlm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/infoxlm-base" target="_blank" rel="noopener noreferrer">infoxlm-base</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/infoxlm-large" target="_blank" rel="noopener noreferrer">infoxlm-large</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2020-02">Feb 2020</time>
+                    <div class="model-content">
+                        <span class="model-name">MiniLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/minilm" target="_blank" rel="noopener noreferrer">microsoft/unilm/minilm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/MiniLM-L12-H384-uncased" target="_blank" rel="noopener noreferrer">MiniLM-L12-H384-uncased</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/Multilingual-MiniLM-L12-H384" target="_blank" rel="noopener noreferrer">Multilingual-MiniLM-L12-H384</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item year-start">
+                <div class="model-entry">
+                    <time datetime="2019-12">Dec 2019</time>
+                    <div class="model-content">
+                        <span class="model-name">LayoutLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/layoutlm" target="_blank" rel="noopener noreferrer">microsoft/unilm/layoutlm</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlm-base-cased" target="_blank" rel="noopener noreferrer">layoutlm-base-cased</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlm-base-uncased" target="_blank" rel="noopener noreferrer">layoutlm-base-uncased</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/layoutlm-large-uncased" target="_blank" rel="noopener noreferrer">layoutlm-large-uncased</a></span>
+                    </div>
+                </div>
+            </li>
+            <li class="model-item">
+                <div class="model-entry">
+                    <time datetime="2019-05">May 2019</time>
+                    <div class="model-content">
+                        <span class="model-name">UniLM</span>
+                        <span class="model-resources"><a href="https://github.com/microsoft/unilm/tree/master/unilm" target="_blank" rel="noopener noreferrer">unilm/unilm</a><span class="resource-separator"> · </span><a href="https://github.com/microsoft/unilm/tree/master/unilm-v1" target="_blank" rel="noopener noreferrer">unilm/unilm-v1</a><span class="resource-separator"> · </span><a href="https://github.com/microsoft/unilm/tree/master/s2s-ft" target="_blank" rel="noopener noreferrer">unilm/s2s-ft</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/unilm-base-cased" target="_blank" rel="noopener noreferrer">unilm-base-cased</a><span class="resource-separator"> · </span><a href="https://huggingface.co/microsoft/unilm-large-cased" target="_blank" rel="noopener noreferrer">unilm-large-cased</a></span>
+                    </div>
+                </div>
+            </li>
+            </ul>
+        </section>
+        <br>
+    </main>
+
+    <footer class="footer container medium-xsmall-copy line-height-1.6">
+        <div class="row align-items-center mb-0.125">
+            <div class="col-12 col-md mb-0.5">
+                <a class="fade" style="margin-top:1px" href="/">&copy; 2022</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="./assets/js/main.min.js"></script>
+</body>
+</html>
